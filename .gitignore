@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv*/
+venv/
+
+# Model weights and run outputs never enter git (FLARE_MODELS_DIR)
+models/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npz
+results/
+outputs/
+runs/
+
+# Logs
+*.log
+

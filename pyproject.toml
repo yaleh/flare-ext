@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flare-ext"
+version = "0.1.0"
+description = "Installable inference extensions for the pinned FLARE repository"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "flare-ext contributors" }]
+dependencies = []
+
+[project.optional-dependencies]
+inference = ["numpy>=1.24", "torch>=2.0", "omegaconf>=2.3", "joblib>=1.2"]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["flare_ext*", "flare_runtime*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
